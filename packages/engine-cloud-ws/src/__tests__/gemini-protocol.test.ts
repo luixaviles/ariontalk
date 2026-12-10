@@ -12,10 +12,10 @@ import {
 
 describe('gemini-protocol', () => {
   describe('buildLiveUrl', () => {
-    it('uses v1alpha API version by default', () => {
+    it('uses v1beta API version by default', () => {
       const url = buildLiveUrl('auth_tokens/test-token');
-      expect(LIVE_API_VERSION).toBe('v1alpha');
-      expect(url).toContain('.v1alpha.GenerativeService.');
+      expect(LIVE_API_VERSION).toBe('v1beta');
+      expect(url).toContain('.v1beta.GenerativeService.');
     });
 
     it('produces BidiGenerateContentConstrained and access_token for ephemeral token preserving slash', () => {
@@ -23,7 +23,7 @@ describe('gemini-protocol', () => {
       const url = buildLiveUrl(token);
 
       expect(url).toBe(
-        'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=auth_tokens/xyz_12345',
+        'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContentConstrained?access_token=auth_tokens/xyz_12345',
       );
     });
 
@@ -32,13 +32,13 @@ describe('gemini-protocol', () => {
       const url = buildLiveUrl(apiKey);
 
       expect(url).toBe(
-        'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContent?key=AIzaSyRawKey123',
+        'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent?key=AIzaSyRawKey123',
       );
     });
 
     it('supports custom apiVersion override if specified', () => {
-      const url = buildLiveUrl('auth_tokens/test', 'v1beta');
-      expect(url).toContain('.v1beta.GenerativeService.');
+      const url = buildLiveUrl('auth_tokens/test', 'v1');
+      expect(url).toContain('.v1.GenerativeService.');
     });
   });
 

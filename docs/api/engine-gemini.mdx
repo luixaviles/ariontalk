@@ -54,7 +54,7 @@ interface GeminiEngineOptions {
 }
 ```
 
-The token server chooses the Gemini Live model and returns it with the token. To request a specific model from a self-hosted token server, pass it in `tokenRequestExtras`, for example `{ model: 'gemini-3.8-live' }`.
+The token server chooses the Gemini Live model and returns it with the token. To request a specific model from a self-hosted token server, pass it in `tokenRequestExtras`, for example `{ model: 'gemini-4-live' }`.
 
 **Advanced hooks.** `GeminiEngineOptions` also accepts `onTokenResponse`, `onUnknownToolCall`, `customImageSource`, `getInitialSessionHandle` and `onSessionHandleChange`, for wrappers that extend the engine. See the type definitions in the package for their signatures.
 
@@ -89,7 +89,7 @@ The engine automatically reconnects on WebSocket disconnection using exponential
 Used only when the token response doesn't name a model:
 
 ```typescript
-const DEFAULT_MODEL = 'gemini-3.8-live';
+const DEFAULT_MODEL = 'gemini-4-live';
 ```
 
 ### Available Voices
