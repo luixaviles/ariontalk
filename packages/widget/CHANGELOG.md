@@ -1,5 +1,15 @@
 # @ariontalk/widget
 
+## 0.4.1
+
+### Patch Changes
+
+- 5bd438c: Stop publishing test type declarations in the npm package.
+- Updated dependencies
+  - @ariontalk/engine-gemini@0.4.1
+  - @ariontalk/core@0.4.1
+  - @ariontalk/engine-local@0.4.1
+
 ## 0.4.0
 
 ### Minor Changes

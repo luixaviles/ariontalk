@@ -1,5 +1,11 @@
 # @ariontalk/token-server
 
+## 0.4.1
+
+### Patch Changes
+
+- Upgrade Gemini Live default model to `gemini-4-live` and switch the Live API transport and token minting to `v1beta` (bumps `@google/genai` to `^2.15.0` in `@ariontalk/token-server`).
+
 ## 0.4.0
 
 ## 0.3.0
