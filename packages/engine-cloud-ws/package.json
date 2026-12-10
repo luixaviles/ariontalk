@@ -18,7 +18,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "peerDependencies": {
-    "@ariontalk/core": "workspace:>=0.4.0 <1.0.0"
+    "@ariontalk/core": "workspace:>=0.4.1"
   },
   "devDependencies": {
     "@ariontalk/core": "workspace:*",

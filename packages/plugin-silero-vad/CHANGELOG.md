@@ -1,5 +1,11 @@
 # @ariontalk/plugin-silero-vad
 
+## 0.4.1
+
+### Patch Changes
+
+- @ariontalk/core@0.4.1
+
 ## 0.4.0
 
 ### Patch Changes
