@@ -50,7 +50,7 @@ describe('POST /api/token', () => {
     }
   });
 
-  it('defaults to gemini-3.8-live, omits thinkingConfig, and returns { token, model }', async () => {
+  it('defaults to gemini-4-live, omits thinkingConfig, and returns { token, model }', async () => {
     const app = makeApp();
     const res = await app.request('/api/token', {
       method: 'POST',
@@ -62,11 +62,11 @@ describe('POST /api/token', () => {
     const json = await res.json();
     assert.deepEqual(json, {
       token: 'auth_tokens/mock-token-123',
-      model: 'gemini-3.8-live',
+      model: 'gemini-4-live',
     });
 
     const constraints = capturedParams?.config?.liveConnectConstraints;
-    assert.equal(constraints?.model, 'gemini-3.8-live');
+    assert.equal(constraints?.model, 'gemini-4-live');
     assert.ok(constraints?.config);
     assert.equal('thinkingConfig' in constraints.config, false);
     assert.equal('tools' in constraints.config, false);

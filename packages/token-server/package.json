@@ -16,7 +16,7 @@
   "dependencies": {
     "hono": "^4.x",
     "@hono/node-server": "^1.x",
-    "@google/genai": "^1.50.1",
+    "@google/genai": "^2.15.0",
     "dotenv": "^16.x"
   },
   "devDependencies": {

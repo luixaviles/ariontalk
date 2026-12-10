@@ -39,7 +39,7 @@ const GEMINI_VOICES: VoiceInfo[] = [
   { id: 'Zephyr', name: 'Zephyr', lang: 'en', local: false },
 ];
 
-const DEFAULT_MODEL = 'gemini-3.8-live';
+const DEFAULT_MODEL = 'gemini-4-live';
 const SESSION_MAX_SEC = 15 * 60;
 const SESSION_WARNING_SEC = 12 * 60;
 const END_SESSION_DRAIN_TIMEOUT_MS = 10000;

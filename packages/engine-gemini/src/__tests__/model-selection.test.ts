@@ -13,7 +13,7 @@ describe('GeminiEngine model selection', () => {
     vi.restoreAllMocks();
   });
 
-  it('uses gemini-3.8-live by default when token response does not specify a model', async () => {
+  it('uses gemini-4-live by default when token response does not specify a model', async () => {
     globalThis.fetch = vi.fn().mockResolvedValue({
       ok: true,
       json: async () => ({ token: 'auth_tokens/test-token' }),
@@ -43,7 +43,7 @@ describe('GeminiEngine model selection', () => {
 
     expect(connectSpy).toHaveBeenCalled();
     const callArgs = connectSpy.mock.calls[0][0];
-    expect((callArgs.handshake as any).setup.model).toBe('models/gemini-3.8-live');
+    expect((callArgs.handshake as any).setup.model).toBe('models/gemini-4-live');
   });
 
   it('uses model specified by token server response when provided', async () => {

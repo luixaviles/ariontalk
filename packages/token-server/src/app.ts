@@ -10,7 +10,7 @@ const PROMPT_TEMPLATE = readFileSync(
   resolve(__dirname, './prompts/voice-assistant.md'), 'utf-8',
 );
 
-const DEFAULT_MODEL = 'gemini-3.8-live';
+const DEFAULT_MODEL = 'gemini-4-live';
 
 function getDefaultModel(): string {
   return process.env.GEMINI_LIVE_MODEL || DEFAULT_MODEL;
@@ -76,7 +76,7 @@ export interface TokenServerOptions {
 
 export function createTokenApp(options: TokenServerOptions = {}): Hono {
   const app = new Hono();
-  const createClient = options.createClient ?? ((apiKey: string) => new GoogleGenAI({ apiKey, apiVersion: 'v1alpha' }));
+  const createClient = options.createClient ?? ((apiKey: string) => new GoogleGenAI({ apiKey, apiVersion: 'v1beta' }));
 
   app.use('/api/token', cors({
     origin: options.corsOrigin ?? '*',

@@ -1,6 +1,6 @@
 import type { EnginePart, FunctionResponse, LiveServerMessage } from './types.js';
 
-export const LIVE_API_VERSION = 'v1alpha';
+export const LIVE_API_VERSION = 'v1beta';
 
 /**
  * Builds the Gemini Live WebSocket endpoint URL.
