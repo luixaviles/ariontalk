@@ -6,7 +6,7 @@ description: API reference for the Gemini Live authentication token server.
 import { Aside } from '@astrojs/starlight/components';
 
 <Aside type="note">
-  `@ariontalk/token-server` is not published on npm — it is a self-hosted server component included in the [ArionTalk repository](https://github.com/luixaviles/ariontalk). Clone the repo and deploy from `packages/token-server/`.
+  `@ariontalk/token-server` is not published on npm — it is a self-hosted server component included in the [ArionTalk repository](https://github.com/luixaviles/ariontalk). Clone the repo and deploy from `packages/token-server/` (Node.js/Hono), or use the 1:1 Python/FastAPI equivalent in [`python/token-server/`](https://github.com/luixaviles/ariontalk/tree/main/python/token-server).
 </Aside>
 
 `@ariontalk/token-server` is a lightweight Node.js server that mints ephemeral authentication tokens for Gemini Live sessions. It keeps your `GEMINI_API_KEY` on the server and issues short-lived, single-use tokens to the browser client.
