@@ -61,7 +61,7 @@ Uses the Gemini Live engine without running a server. [Request early access](htt
 
 ### Self-hosted
 
-You can run the included token server with your own Gemini API key instead of the hosted service. See [Token Server](https://ariontalk.com/docs/api/token-server/) in the docs.
+You can run the included token server (Node.js/Hono in [`packages/token-server`](./packages/token-server) or Python/FastAPI in [`python/token-server`](./python/token-server)) with your own Gemini API key instead of the hosted service. See [Token Server](https://ariontalk.com/docs/api/token-server/) in the docs.
 
 ## Try the demo
 
